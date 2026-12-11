@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dirkdepre.github.io/unfluff-site/sitemap.xml
+Sitemap: https://www.unfluff.org/sitemap.xml
